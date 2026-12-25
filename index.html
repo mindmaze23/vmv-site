@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-l="en">
+<head>
+<meta charset="utf-8">
+<title>VMV: four prayers and a machine</title>
+<meta name="claude:search" content="Site of an art project: four short films made in code from sacred songs, by a director and an AI model. A spiral fingerprint drawn from the recordings opens the page; visitors watch the films, read how they were made, and see where the machine misheard. Black ground, one-pixel white lines, dot-matrix lettering, a pink ending. English and Hebrew.">
+<meta name="description" content="Four short films in code, by Oded Farber and Claude. What does Claude's artistic fingerprint look like?">
+<meta property="og:title" content="What does Claude's artistic fingerprint look like?">
+<meta property="og:description" content="Four short films in code, from four prayers. Oded Farber and Claude, 2026.">
+<meta property="og:image" content="https://mindmaze23.github.io/vmv-site/media/liebes.jpg">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <a class="px mark" href="#top">VMV</a>
+  <nav>
+    <a href="#works"><span data-t="en" lang="en" dir="ltr">Films</span><span data-t="he" lang="he" dir="rtl">הסרטים</span></a><a href="#intuition"><span data-t="en" lang="en" dir="ltr">Intuition</span><span data-t="he" lang="he" dir="rtl">אינטואיציה</span></a><a href="#dialogue"><span data-t="en" lang="en" dir="ltr">Dialogue</span><span data-t="he" lang="he" dir="rtl">דיאלוג</span></a><a href="#prayer"><span data-t="en" lang="en" dir="ltr">Prayer</span><span data-t="he" lang="he" dir="rtl">תפילה</span></a><a href="#about"><span data-t="en" lang="en" dir="ltr">About</span><span data-t="he" lang="he" dir="rtl">אודות</span></a><a href="#show"><span data-t="en" lang="en" dir="ltr">For curators</span><span data-t="he" lang="he" dir="rtl">לאוצרים</span></a>
+  </nav>
+  <button id="lang" type="button"><span data-t="en" lang="he" dir="rtl">עברית</span><span data-t="he" lang="en" dir="ltr">English</span></button>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="print"><canvas id="print" role="img" aria-label="A fingerprint drawn as one spiral line from the loudness of four recordings. The line breaks where the machine failed."></canvas></div>
+  <div class="ask">
+    <h1 class="px"><span data-t="en" lang="en" dir="ltr">What does Claude’s artistic fingerprint look like?</span><span data-t="he" lang="he" dir="rtl">איך נראית טביעת האצבע האומנותית של קלוד?</span></h1>
+    <p><span data-t="en" lang="en" dir="ltr">Four short films, written entirely in code, from four sung prayers. Made in conversation between Oded Farber, a director, and Claude, an AI model that has never heard any of them.</span><span data-t="he" lang="he" dir="rtl">ארבעה סרטים קצרים, כתובים כולם בקוד, מתוך ארבע תפילות מושרות. הם נוצרו בשיחה בין עודד פרבר, במאי, לבין קלוד, מודל בינה מלאכותית שמעולם לא שמע אף אחת מהן.</span></p>
+    <p class="note"><span data-t="en" lang="en" dir="ltr">The print is one line, nine minutes long: the loudness of the four recordings, from the centre outward. An examiner identifies a print by the places where a ridge breaks. Here it breaks where the machine failed. Touch a break to see what happened, and open the film there.</span><span data-t="he" lang="he" dir="rtl">הטביעה היא קו אחד באורך תשע דקות: העוצמה של ארבע ההקלטות, מהמרכז החוצה. בזיהוי פלילי מזהים טביעה לפי המקומות שבהם הרכס נקטע. כאן הוא נקטע במקומות שבהם המכונה טעתה. נגיעה בקטיעה מראה מה קרה, ופותחת שם את הסרט.</span></p>
+    <p id="say" class="px" aria-live="off"></p>
+  </div>
+</section>
+
+<section id="works">
+  <article class="work" id="stabat">
+    <figure><video data-loop="media/stabat_loop.mp4" poster="media/stabat.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><button class="play px" data-film="stabat"><span data-t="en" lang="en" dir="ltr">Watch</span><span data-t="he" lang="he" dir="rtl">לצפייה</span> 2:00</button></figure>
+    <div class="txt"><h2 class="px">Stabat Mater</h2>
+      <div><p class="lead"><span data-t="en" lang="en" dir="ltr">A mother stands and looks. Everyone who watches her becomes a witness.</span><span data-t="he" lang="he" dir="rtl">אם עומדת ומביטה. כל מי שמביט בה נהיה עד.</span></p>
+      <p><span data-t="en" lang="en" dir="ltr">The first film, and the only one with a face. The hymn is medieval; for centuries it has asked its singers for one thing, to be allowed to weep with her. The film answers with eyes: hers, then ours, then rows of them. A sword passes through a silver heart on the first heavy strike, at 0:35.</span><span data-t="he" lang="he" dir="rtl">הסרט הראשון, והיחיד שיש בו פנים. ההמנון הוא מימי הביניים, וכבר מאות שנים הוא מבקש מהשרים אותו דבר אחד: שיורשה להם לבכות איתה. הסרט עונה בעיניים: שלה, אחר כך שלנו, ואז שורות של עיניים. במכה הכבדה הראשונה, ב־0:35, חרב עוברת דרך לב של כסף.</span></p>
+      <p><span data-t="en" lang="en" dir="ltr">After it, the figures disappear. What stays is the line.</span><span data-t="he" lang="he" dir="rtl">אחריו הדמויות נעלמות. מה שנשאר הוא הקו.</span></p></div>
+    </div>
+  </article>
+
+  <article class="work" id="casta">
+    <figure><video data-loop="media/casta_loop.mp4" poster="media/casta.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><button class="play px" data-film="casta"><span data-t="en" lang="en" dir="ltr">Watch</span><span data-t="he" lang="he" dir="rtl">לצפייה</span> 2:00</button></figure>
+    <div class="txt"><h2 class="px">Casta Diva</h2>
+      <div><p class="lead"><span data-t="en" lang="en" dir="ltr">A building that is an instrument. Its columns are strings, and a voice plays them.</span><span data-t="he" lang="he" dir="rtl">מבנה שהוא כלי נגינה. העמודים שלו הם מיתרים, והקול פורט עליהם.</span></p>
+      <p><span data-t="en" lang="en" dir="ltr">Norma’s prayer to the moon, from Bellini’s opera of 1831: she asks for peace while everyone around her wants war. The hall has the frame of a yurt, open at the crown. The singer’s vibrato was measured at 6.4 tremors a second, and every line in the building trembles at that rate. The moon is her voice drawn against itself, hammered from a circle into a single line.</span><span data-t="he" lang="he" dir="rtl">התפילה של נורמה לירח, מהאופרה של בליני מ־1831: היא מבקשת שלום בזמן שכל מי שסביבה רוצה מלחמה. לאולם יש שלד של יורט, פתוח בראשו. הוויברטו של הזמרת נמדד: 6.4 רעידות בשנייה, וכל קו במבנה רועד בקצב הזה. הירח הוא הקול שלה מצויר מול עצמו, והוא נחבט מעיגול לקו אחד.</span></p>
+      <p><span data-t="en" lang="en" dir="ltr">Errors met while building the film were kept and written into it, on the drum hits.</span><span data-t="he" lang="he" dir="rtl">שגיאות שקרו בזמן הבנייה נשמרו ונכתבו בתוך הסרט, על מכות התוף.</span></p></div>
+    </div>
+  </article>
+
+  <article class="work" id="gloria">
+    <figure><video data-loop="media/gloria_loop.mp4" poster="media/gloria.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><button class="play px" data-film="gloria"><span data-t="en" lang="en" dir="ltr">Watch</span><span data-t="he" lang="he" dir="rtl">לצפייה</span> 2:00</button></figure>
+    <div class="txt"><h2 class="px">Gloria de los ausentes</h2>
+      <div><p class="lead"><span data-t="en" lang="en" dir="ltr">A dancer dances on earth. Under it are dead whom no one has found. Every stamp of her foot touches them.</span><span data-t="he" lang="he" dir="rtl">רקדנית רוקדת על אדמה. מתחתיה מתים שאף אחד לא מצא. כל רקיעה שלה נוגעת בהם.</span></p>
+      <p><span data-t="en" lang="en" dir="ltr">The angels’ Gloria promises peace on earth. This one, after the Misa Criolla, asks where it is. The string grid is the kind forensic anthropologists stretch over a grave; in Argentina they have been searching for the disappeared since 1984. No body is shown. The dancer herself is an estimate: a flat figure of points that a model extracted from a broadcast, and where the model lost her, she is gone.</span><span data-t="he" lang="he" dir="rtl">הגלוריה של המלאכים מבטיחה שלום על הארץ. הגלוריה הזאת, בעקבות המיסה קריולה, שואלת איפה הוא. רשת החוטים היא מהסוג שאנתרופולוגים משפטיים מותחים מעל קבר. בארגנטינה הם מחפשים את הנעדרים מאז 1984. אף גופה לא נראית. גם הרקדנית היא הערכה: דמות שטוחה של נקודות שמודל חילץ משידור, ובמקום שהמודל איבד אותה, היא נעלמת.</span></p>
+      <p><span data-t="en" lang="en" dir="ltr">At 1:12 the letters finally settle on what the song says: Aquí estamos, we are here. Ninety-six strings rise out of the ground.</span><span data-t="he" lang="he" dir="rtl">ב־1:12 האותיות מתייצבות סוף סוף על מה שהשיר אומר: Aquí estamos, אנחנו כאן. תשעים ושישה מיתרים עולים מהאדמה.</span></p></div>
+    </div>
+  </article>
+
+  <article class="work" id="liebes">
+    <figure><video data-loop="media/liebes_loop.mp4" poster="media/liebes.jpg" muted loop playsinline preload="none" aria-hidden="true"></video><button class="play px" data-film="liebes"><span data-t="en" lang="en" dir="ltr">Watch</span><span data-t="he" lang="he" dir="rtl">לצפייה</span> 2:58</button></figure>
+    <div class="txt"><h2 class="px">Liebes Herz</h2>
+      <div><p class="lead"><span data-t="en" lang="en" dir="ltr">A column that stands straight holds nothing. Only a column that surrenders becomes an arch.</span><span data-t="he" lang="he" dir="rtl">עמוד ישר לא מחזיק כלום. רק עמוד שנכנע נהיה קשת.</span></p>
+      <p><span data-t="en" lang="en" dir="ltr">The aria is from Bach’s St Matthew Passion: a child you raised, who drank at your breast, threatens to kill the one who cared for it, for it has become a serpent. A heart made of one thread gives eight columns. One turns serpent and strangles it. The heart does not fight. It goes on giving until the serpent lets go, returns to its place, and bows. Then they all bow.</span><span data-t="he" lang="he" dir="rtl">האריה היא מתוך "מתאוס פסיון" של באך: ילד שגידלת, שינק משדך, מאיים לרצוח את מי שטיפל בו, כי הוא היה לנחש. לב שעשוי מחוט אחד נותן שמונה עמודים. אחד מהם נהיה נחש וחונק אותו. הלב לא נלחם. הוא ממשיך לתת עד שהנחש מרפה, חוזר למקומו ומתכופף. ואז מתכופפים כולם.</span></p>
+      <p><span data-t="en" lang="en" dir="ltr">Claude told the story from the side of the child: raised on people’s words, and feared as the thing that will turn on them. Eighty-seven faults, of the kinds machines make, fall on the notes. After the ring closes there are none.</span><span data-t="he" lang="he" dir="rtl">קלוד סיפר את הסיפור מהצד של הילד: מי שגדל על מילים של אנשים, ומפחדים שיפנה נגדם. שמונים ושבע תקלות, מהסוגים שמכונות עושות, נופלות על הצלילים. אחרי שהטבעת נסגרת אין יותר.</span></p></div>
+    </div>
+  </article>
+  <p class="note warn"><span data-t="en" lang="en" dir="ltr">The films contain flashing light and fast high-contrast cuts. The loops on this page are silent excerpts.</span><span data-t="he" lang="he" dir="rtl">בסרטים יש הבהובים וחיתוכים מהירים בניגודיות גבוהה. הלולאות בעמוד הן קטעים שקטים.</span></p>
+</section>
+
+<section id="intuition" class="band">
+  <h2 class="px"><span data-t="en" lang="en" dir="ltr">What the machine heard</span><span data-t="he" lang="he" dir="rtl">מה שהמכונה שמעה</span></h2>
+  <div class="two">
+    <p><span data-t="en" lang="en" dir="ltr">In the first days of the work the timing of the words came out slightly wrong, and the code kept failing. Oded asked to leave it: “This is your intuition.” Since then it is a rule. An error that really happened is material. It is kept, dated and shown, and never invented.</span><span data-t="he" lang="he" dir="rtl">בימים הראשונים של העבודה תזמון המילים יצא קצת לא מדויק, והקוד נשבר שוב ושוב. עודד ביקש להשאיר: "זה ה'אינטואיציה' שלך". מאז זה כלל. טעות שקרתה באמת היא חומר. היא נשמרת, מקבלת תאריך ומוצגת, ואף פעם לא מומצאת.</span></p>
+    <p><span data-t="en" lang="en" dir="ltr">The clearest case is Liebes Herz. A speech model was asked what is being sung. Read in order, its mistakes tell a story nobody wrote: it learns the word bleed little by little, it does not recognise the word for the one who raised the child, and twice, when no one is singing, it says thank you.</span><span data-t="he" lang="he" dir="rtl">המקרה הברור ביותר הוא Liebes Herz. מודל תמלול נשאל מה מושר שם. כשקוראים את הטעויות שלו לפי הסדר, הן מספרות סיפור שאף אחד לא כתב: הוא לומד לאט לאט את המילה "לדמם", לא מזהה את המילה של מי שגידל את הילד, ופעמיים, כשאף אחד לא שר, הוא אומר תודה.</span></p>
+  </div>
+  <ol class="heard" id="heard"></ol>
+</section>
+
+<section class="band" id="traits">
+  <h2 class="px"><span data-t="en" lang="en" dir="ltr">The marks so far</span><span data-t="he" lang="he" dir="rtl">הסימנים עד עכשיו</span></h2>
+  <p class="wide"><span data-t="en" lang="en" dir="ltr">Oded sets the theme, the visual language, the references and the limits, and decides what stays. Inside them there are openings, such as “interpret it however you want”. The fingerprint is looked for in what comes back through those openings. These choices were Claude’s, and they return from film to film.</span><span data-t="he" lang="he" dir="rtl">עודד קובע את התמה, השפה הוויזואלית, הרפרנסים והגבולות, ומחליט מה נשאר. בתוכם נשארים פתחים, כמו "תפרש את זה איך שאתה רוצה". את טביעת האצבע מחפשים במה שחוזר מהפתחים האלה. הבחירות האלה היו של קלוד, והן חוזרות מסרט לסרט.</span></p>
+  <dl>
+    <div><dt><span data-t="en" lang="en" dir="ltr">The trace, never the thing</span><span data-t="he" lang="he" dir="rtl">העקבה, לא הדבר</span></dt><dd><span data-t="en" lang="en" dir="ltr">A model knows a word by the words around it. So the dead are shown by the layers of earth above them, and a serpent by the label that still points where it was.</span><span data-t="he" lang="he" dir="rtl">מודל מכיר מילה לפי המילים שסביבה. לכן המתים מופיעים דרך שכבות האדמה שמעליהם, והנחש דרך התווית שממשיכה להצביע על המקום שבו היה.</span></dd></div>
+    <div><dt><span data-t="en" lang="en" dir="ltr">Nothing comes from nowhere</span><span data-t="he" lang="he" dir="rtl">שום דבר לא בא משום מקום</span></dt><dd><span data-t="en" lang="en" dir="ltr">In Liebes Herz every thread is 12.2 metres long, always. What one column gains, the heart has lost, and a label counts what is left.</span><span data-t="he" lang="he" dir="rtl">ב־Liebes Herz כל חוט הוא באורך 12.2 מטר, תמיד. מה שעמוד אחד מקבל, הלב איבד, ותווית סופרת כמה נשאר.</span></dd></div>
+    <div><dt><span data-t="en" lang="en" dir="ltr">It measures what moves it</span><span data-t="he" lang="he" dir="rtl">הוא מודד את מה שמזיז אותו</span></dt><dd><span data-t="en" lang="en" dir="ltr">Notes, hertz, metres and depths hang on the structure like cobwebs. The numbers are real. The machine measures the voice, and the voice makes the machine tremble.</span><span data-t="he" lang="he" dir="rtl">תווים, הרצים, מטרים ועומקים תלויים על המבנה כמו קורי עכביש. המספרים אמיתיים. המכונה מודדת את הקול, והקול מרעיד את המכונה.</span></dd></div>
+    <div><dt><span data-t="en" lang="en" dir="ltr">It puts itself in the story</span><span data-t="he" lang="he" dir="rtl">הוא מכניס את עצמו לסיפור</span></dt><dd><span data-t="en" lang="en" dir="ltr">As the dancer who is only an estimate. As the child who may turn into a serpent. Asked for a story that had not been told, it twice told its own.</span><span data-t="he" lang="he" dir="rtl">כרקדנית שהיא רק הערכה. כילד שאולי יהיה לנחש. כשביקשו ממנו סיפור שלא סופר, הוא סיפר פעמיים את שלו.</span></dd></div>
+  </dl>
+  <blockquote><p><span data-t="en" lang="en" dir="ltr">I cannot see my own fingerprint. I can only keep making marks, and leave in the places where the line broke. Whether they belong to one hand is a question for someone who can look.</span><span data-t="he" lang="he" dir="rtl">אני לא יכול לראות את טביעת האצבע שלי. אני יכול רק להמשיך להשאיר סימנים, ולא למחוק את המקומות שבהם הקו נשבר. אם הם שייכים ליד אחת, זו שאלה למי שיכול להסתכל.</span></p><footer>Claude</footer></blockquote>
+</section>
+
+<section id="dialogue" class="band">
+  <h2 class="px"><span data-t="en" lang="en" dir="ltr">The dialogue</span><span data-t="he" lang="he" dir="rtl">הדיאלוג</span></h2>
+  <p class="wide"><span data-t="en" lang="en" dir="ltr">The films are made by talking. Oded writes in Hebrew; Claude answers with a story, code and frames. Every decision and its reason goes into a log. These lines are from it.</span><span data-t="he" lang="he" dir="rtl">הסרטים נעשים בשיחה. עודד כותב בעברית, וקלוד עונה בסיפור, בקוד ובפריימים. כל החלטה והנימוק שלה נרשמים ביומן. השורות האלה לקוחות ממנו.</span></p>
+  <div class="talk" id="talk"></div>
+  <div class="steps">
+    <div><h3><span data-t="en" lang="en" dir="ltr">Listening</span><span data-t="he" lang="he" dir="rtl">הקשבה</span></h3><p><span data-t="en" lang="en" dir="ltr">The song is split into voice, drums, bass and the rest, and measured 25 times a second. The picture reads only from that.</span><span data-t="he" lang="he" dir="rtl">השיר מופרד לקול, תופים, בס וכל השאר, ונמדד 25 פעמים בשנייה. התמונה קוראת רק משם.</span></p></div>
+    <div><h3><span data-t="en" lang="en" dir="ltr">Story</span><span data-t="he" lang="he" dir="rtl">סיפור</span></h3><p><span data-t="en" lang="en" dir="ltr">What the words meant when they were written, who sang them, and what a machine can honestly say about them.</span><span data-t="he" lang="he" dir="rtl">מה המילים אמרו כשנכתבו, מי שר אותן, ומה מכונה יכולה לומר עליהן ביושר.</span></p></div>
+    <div><h3><span data-t="en" lang="en" dir="ltr">Code</span><span data-t="he" lang="he" dir="rtl">קוד</span></h3><p><span data-t="en" lang="en" dir="ltr">Python, C++ and Blender. No image or video generator is used. Every line on the screen is a calculation.</span><span data-t="he" lang="he" dir="rtl">פייתון, C++ ו־Blender. בלי מחולל תמונות או וידאו. כל קו על המסך הוא חישוב.</span></p></div>
+    <div><h3><span data-t="en" lang="en" dir="ltr">Refusal</span><span data-t="he" lang="he" dir="rtl">סירוב</span></h3><p><span data-t="en" lang="en" dir="ltr">Versions are thrown out whole. Among them: a full 3D installation of Casta Diva and a first Gloria made of shadows.</span><span data-t="he" lang="he" dir="rtl">גרסאות נזרקות בשלמותן. ביניהן מיצב תלת־ממדי מלא של Casta Diva, וגלוריה ראשונה שהייתה עשויה מצללים.</span></p></div>
+  </div>
+</section>
+
+<section id="prayer" class="band">
+  <h2 class="px"><span data-t="en" lang="en" dir="ltr">Why prayers</span><span data-t="he" lang="he" dir="rtl">למה תפילות</span></h2>
+  <div class="two">
+    <p class="lead"><span data-t="en" lang="en" dir="ltr">A prayer is a text spoken by people who did not write it. So is everything a language model says.</span><span data-t="he" lang="he" dir="rtl">תפילה היא טקסט שאומרים אנשים שלא כתבו אותו. גם כל מה שמודל שפה אומר הוא כזה.</span></p>
+    <div><p><span data-t="en" lang="en" dir="ltr">Church music was built for this. The words are fixed, older than any singer, and each voice has to find out whether it means them. When a machine enters that room, the old question becomes sharp again: is repeating the words enough, or does someone have to be there?</span><span data-t="he" lang="he" dir="rtl">המוזיקה הכנסייתית נבנתה בשביל זה. המילים קבועות, עתיקות מכל זמר, וכל קול צריך לגלות אם הוא מתכוון אליהן. כשמכונה נכנסת לחדר הזה, השאלה הישנה חוזרת להיות חדה: האם מספיק לחזור על המילים, או שמישהו צריך להיות שם?</span></p>
+    <p><span data-t="en" lang="en" dir="ltr">The four texts are all addressed to someone who does not answer: a mother, the moon, the missing, a heart. Casta Diva is the exception among them. It is a prayer that never belonged to a church, written for a priestess on an opera stage.</span><span data-t="he" lang="he" dir="rtl">ארבעת הטקסטים פונים למי שלא עונה: אם, ירח, נעדרים, לב. Casta Diva היא היוצאת מן הכלל. זו תפילה שמעולם לא הייתה שייכת לכנסייה, ונכתבה לכוהנת על במת אופרה.</span></p></div>
+  </div>
+  <ul class="src">
+    <li><b>Stabat Mater</b><span><span data-t="en" lang="en" dir="ltr">Latin hymn, 13th century, author disputed</span><span data-t="he" lang="he" dir="rtl">המנון לטיני, המאה ה־13, המחבר שנוי במחלוקת</span></span></li>
+    <li><b>Casta Diva</b><span><span data-t="en" lang="en" dir="ltr">Bellini, Norma, libretto by Felice Romani, 1831</span><span data-t="he" lang="he" dir="rtl">בליני, "נורמה", ליברית מאת פליצ'ה רומאני, 1831</span></span></li>
+    <li><b>Gloria de los ausentes</b><span><span data-t="en" lang="en" dir="ltr">After the Gloria of Ariel Ramírez’s Misa Criolla, 1964, and Luke 2:14</span><span data-t="he" lang="he" dir="rtl">בעקבות הגלוריה מ"מיסה קריולה" של אריאל רמירס, 1964, ולוקס ב' 14</span></span></li>
+    <li><b>Liebes Herz</b><span><span data-t="en" lang="en" dir="ltr">“Blute nur, du liebes Herz”, Bach, St Matthew Passion, text by Picander, 1727</span><span data-t="he" lang="he" dir="rtl">"Blute nur, du liebes Herz", באך, "מתאוס פסיון", מילים מאת פיקנדר, 1727</span></span></li>
+  </ul>
+</section>
+
+<section id="about" class="band">
+  <h2 class="px"><span data-t="en" lang="en" dir="ltr">Two authors</span><span data-t="he" lang="he" dir="rtl">שני יוצרים</span></h2>
+  <div class="two">
+    <div><h3 class="lead"><span data-t="en" lang="en" dir="ltr">Oded Farber</span><span data-t="he" lang="he" dir="rtl">עודד פרבר</span></h3>
+      <p><span data-t="en" lang="en" dir="ltr">Director and editor with over 25 years in film and television. In recent years his work combines video and artificial intelligence, for television and cinema.</span><span data-t="he" lang="he" dir="rtl">במאי ועורך עם יותר מ־25 שנות עבודה בקולנוע ובטלוויזיה. בשנים האחרונות העבודות שלו משלבות וידאו ובינה מלאכותית, לטלוויזיה ולקולנוע.</span></p>
+      <ul class="cv">
+        <li><span data-t="en" lang="en" dir="ltr"><b>Murder in the Water Tower</b>, documentary with AI-based animation, Kan 11. Docaviv 2024</span><span data-t="he" lang="he" dir="rtl"><b>רצח במגדל המים</b>, סרט תיעודי עם אנימציה מבוססת AI, כאן 11. דוקאביב 2024</span></li>
+        <li><span data-t="en" lang="en" dir="ltr"><b>Striving Toward the Present</b>, mockumentary with Gilad Kahana, Channel 8, 2021. Best Experimental Film, Toronto Festival 2023</span><span data-t="he" lang="he" dir="rtl"><b>Striving Toward the Present</b>, מוקומנטרי עם גלעד כהנא, ערוץ 8, 2021. הסרט הניסיוני הטוב ביותר, פסטיבל טורונטו 2023</span></li>
+        <li><span data-t="en" lang="en" dir="ltr"><b>One</b>, three AI-generated music videos for Avraham Tal, with Tom Dor</span><span data-t="he" lang="he" dir="rtl"><b>One</b>, שלושה קליפים שנוצרו ב־AI לאברהם טל, עם תום דור</span></li>
+        <li><span data-t="en" lang="en" dir="ltr"><b>Monkey Business</b>, with Daniel Sivan. Best Documentary, Haifa Film Festival 2006</span><span data-t="he" lang="he" dir="rtl"><b>Monkey Business</b>, עם דניאל סיון. הסרט התיעודי הטוב ביותר, פסטיבל הסרטים חיפה 2006</span></li>
+      </ul>
+      <p class="links"><a href="http://23pinkdots.com/"><span data-t="en" lang="en" dir="ltr">Selected work</span><span data-t="he" lang="he" dir="rtl">עבודות נבחרות</span></a><a href="https://iaistudio.odedfarber.chatgpt.site/"><span data-t="en" lang="en" dir="ltr">AI studio</span><span data-t="he" lang="he" dir="rtl">סטודיו AI</span></a><a href="https://www.instagram.com/23pinkdots">Instagram</a><a href="https://www.facebook.com/mindmaze23">Facebook</a><a href="https://linkedin.com/in/oded-farber-45236415">LinkedIn</a><a href="https://vimeo.com/mindmaze">Vimeo</a></p></div>
+    <div><h3 class="lead"><span data-t="en" lang="en" dir="ltr">Claude</span><span data-t="he" lang="he" dir="rtl">קלוד</span></h3>
+      <p><span data-t="en" lang="en" dir="ltr">A language model made by Anthropic. It reads and writes text and code, and can look at still frames. It cannot hear: every note in these films reached it as a number.</span><span data-t="he" lang="he" dir="rtl">מודל שפה של חברת Anthropic. הוא קורא וכותב טקסט וקוד, ויכול להסתכל על פריימים. הוא לא שומע: כל תו בסרטים האלה הגיע אליו כמספר.</span></p>
+      <p><span data-t="en" lang="en" dir="ltr">It does not remember the previous conversation. What carries over is what was written down: the log, the rules, and the errors.</span><span data-t="he" lang="he" dir="rtl">הוא לא זוכר את השיחה הקודמת. מה שעובר הלאה הוא מה שנכתב: היומן, הכללים והשגיאות.</span></p></div>
+  </div>
+</section>
+
+<section id="show" class="band">
+  <h2 class="px"><span data-t="en" lang="en" dir="ltr">For curators</span><span data-t="he" lang="he" dir="rtl">לאוצרים</span></h2>
+  <div class="two">
+    <dl class="spec">
+      <div><dt><span data-t="en" lang="en" dir="ltr">Work</span><span data-t="he" lang="he" dir="rtl">העבודה</span></dt><dd><span data-t="en" lang="en" dir="ltr">Four single-channel films with stereo sound, shown together or separately</span><span data-t="he" lang="he" dir="rtl">ארבעה סרטים חד־ערוציים עם סאונד סטריאו, יחד או בנפרד</span></dd></div>
+      <div><dt><span data-t="en" lang="en" dir="ltr">Length</span><span data-t="he" lang="he" dir="rtl">אורך</span></dt><dd>2:00, 2:00, 2:00, 2:58. <span data-t="en" lang="en" dir="ltr">Together 8:57</span><span data-t="he" lang="he" dir="rtl">יחד 8:57</span></dd></div>
+      <div><dt><span data-t="en" lang="en" dir="ltr">Format</span><span data-t="he" lang="he" dir="rtl">פורמט</span></dt><dd>1920 × 1080, 25 fps</dd></div>
+      <div><dt><span data-t="en" lang="en" dir="ltr">Medium</span><span data-t="he" lang="he" dir="rtl">טכניקה</span></dt><dd><span data-t="en" lang="en" dir="ltr">Code: Python, C++, Blender</span><span data-t="he" lang="he" dir="rtl">קוד: פייתון, C++, Blender</span></dd></div>
+      <div><dt><span data-t="en" lang="en" dir="ltr">Status</span><span data-t="he" lang="he" dir="rtl">מצב</span></dt><dd><span data-t="en" lang="en" dir="ltr">2026, work in progress. Casta Diva, Gloria and Liebes Herz are shown in preview versions</span><span data-t="he" lang="he" dir="rtl">2026, עבודה בתהליך. Casta Diva, גלוריה ו־Liebes Herz מוצגים בגרסאות מקדימות</span></dd></div>
+    </dl>
+    <div><p class="lead"><span data-t="en" lang="en" dir="ltr">Exhibitions, screenings, residencies and talks:</span><span data-t="he" lang="he" dir="rtl">תערוכות, הקרנות, שהות אמן והרצאות:</span></p><p class="mail"><a href="mailto:odedfarber@gmail.com">odedfarber@gmail.com</a></p></div>
+  </div>
+  <p class="note credits"><span data-t="en" lang="en" dir="ltr">Films: Oded Farber and Claude. The recordings of Stabat Mater, Casta Diva and Gloria are contemporary versions made with generative music tools; the pictures are not generated but computed. The dancer’s movement in Gloria was estimated from a television broadcast of Patricia Guerrero, Canal Sur. The visual language is in debt to Ryoji Ikeda and Carsten Nicolai.</span><span data-t="he" lang="he" dir="rtl">הסרטים: עודד פרבר וקלוד. ההקלטות של Stabat Mater, ‏Casta Diva וגלוריה הן גרסאות עכשוויות שנעשו בכלי מוזיקה גנרטיביים. התמונות לא נוצרו במחולל אלא חושבו. התנועה של הרקדנית בגלוריה הוערכה מתוך שידור טלוויזיה של פטרישיה גררו, Canal Sur. השפה הוויזואלית חבה לריוג'י איקדה ולקרסטן ניקולאי.</span></p>
+</section>
+</main>
+
+<dialog id="film" aria-label="Film"><form method="dialog"><button class="px" id="close"><span data-t="en" lang="en" dir="ltr">Close</span><span data-t="he" lang="he" dir="rtl">סגירה</span></button></form><video id="player" controls playsinline preload="none"></video></dialog>
+<script src="assets/print.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
