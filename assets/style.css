@@ -6,6 +6,8 @@ html{scroll-padding-top:64px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:300 18px/1.6 "Frank Ruhl Libre","Times New Roman",serif;overflow-x:clip}
 html[data-l=en] [data-t=he],html[data-l=he] [data-t=en]{display:none}
 .px{font-family:"VMV Pixel",monospace;font-weight:400;letter-spacing:0}
+/* Hebrew is set in Alef, titles included; Latin titles keep the pixels */
+html[data-l=he] body,span[lang=he]{font-family:Alef,Arial,sans-serif;font-weight:400}h1 span[lang=he],h2 span[lang=he],[lang=he] b,html[data-l=he] b{font-weight:700}
 a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}a:hover{color:var(--pink)}
 :focus-visible{outline:1px solid var(--pink);outline-offset:4px}
 button{font:inherit;color:inherit;background:none;border:1px solid var(--ink);min-height:44px;padding:0 18px;cursor:pointer}button:hover{border-color:var(--pink);color:var(--pink)}

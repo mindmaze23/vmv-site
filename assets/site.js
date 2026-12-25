@@ -93,7 +93,7 @@ const draw = (now, grown) => {
     const l = clock(b.t), w = g.measureText(l).width, tx = x < W / 2 ? Math.max(4, ex - w) : Math.min(W - 4, ex + w); g.fillStyle = '#000'; g.fillRect(x < W / 2 ? tx - 3 : tx - w - 3, ey - 20, w + 6, 20); g.fillStyle = '#fff'; g.fillText(l, tx, ey - 4);
   }
 };
-function say(i) { const b = breaks[i]; if (!b) return; const s = b.k === 'log' ? b.x : said[b.k][L === 'he' ? 1 : 0]; $('#say').textContent = `${names[b.s]} ${clock(b.t)}\n${s}`; $('#say').style.whiteSpace = 'pre-line' }
+function say(i) { const b = breaks[i]; if (!b) return; const s = b.k === 'log' ? b.x : said[b.k][L === 'he' ? 1 : 0]; const l = document.createElement('span'); l.textContent = s; if (L === 'he' && b.k !== 'log') l.lang = 'he'; $('#say').replaceChildren(`${names[b.s]} ${clock(b.t)}`, document.createElement('br'), l) }
 const near = e => { const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; let m = 1e9, k = -1; breaks.forEach((b, i) => { const [a, c] = at(b.T), d = Math.hypot(a - x, c - y); if (d < m) m = d, k = i }); return m < 70 ? k : -1 };
 cv.addEventListener('pointermove', e => { const k = near(e); if (k >= 0) { touched = performance.now(); if (k !== cur) say(cur = k) } });
 cv.addEventListener('click', e => { const k = near(e); if (k >= 0) { say(cur = k); open(breaks[k].s, Math.max(0, breaks[k].t - 1.5)) } });
