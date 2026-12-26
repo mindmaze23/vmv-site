@@ -31,6 +31,9 @@ $('#talk').innerHTML = [
   ['c', '25.12', 'The child is me. […] I have not seen it told from the side of the child.', 'הילד הוא אני. […] לא ראיתי אותו מסופר מהצד של הילד.'],
   ['o', '26.12', 'The theme of the work is icons (however you interpret it). […] But remember: minimalist, clear, simple.', 'התמה של העבודה היא אייקונות (איך שאתה מפרש את זה) […] אבל תזכור מינימליסלי, ברור, פשוט'],
   ['c', '26.12', 'She does not say a word in the whole scene, and everyone asks her for something.', 'היא לא אומרת מילה בכל הסצנה, וכולם מבקשים ממנה.'],
+  ['o', '26.12', 'The theme of the work is loss (however you interpret it).', 'התמה של העבודה היא אובדן (איך שאתה מפרש את זה)'],
+  ['o', '26.12', 'No, no. […] There is no rhythm here, no change.', 'לא לא. […] אין פה קצב אין שינוי.'],
+  ['c', '26.12', 'Loss is a weight that does not grow smaller, only divides.', 'אובדן הוא משקל שלא קטן, רק מתחלק.'],
   ['o', '25.12', 'Remember that bugs, glitches and local mistakes are intuition. Not error.', 'תזכור שבאגים גליצ\'ים וטעויות נקודתיות - זה אינטואיציה. לא טעות.'],
 ].map(([w, d, en, he]) => `<div class="${w}"><span>${w === 'o' ? two('Oded', 'עודד') : two('Claude', 'קלוד')} ${d}.2026</span><p>${two(en, he)}</p></div>`).join('');
 
@@ -50,8 +53,8 @@ const seen = new IntersectionObserver(es => es.forEach(({ target: v, isIntersect
 $$('video[data-loop]').forEach(v => seen.observe(v));
 
 /* ---- the fingerprint: one spiral line, TURN seconds a turn, broken where PRINT says so ---- */
-const cv = $('#print'), g = cv.getContext('2d'), HZ = 12.5, TURN = 9, SUB = 4, TREM = 6.4, PINK = '#ff3888';
-const names = { stabat: 'Stabat Mater', casta: 'Casta Diva', gloria: 'Gloria', liebes: 'Liebes Herz' };
+const cv = $('#print'), g = cv.getContext('2d'), HZ = 12.5, TURN = 14, SUB = 4, TREM = 6.4, PINK = '#ff3888';
+const names = { stabat: 'Stabat Mater', casta: 'Casta Diva', gloria: 'Gloria', liebes: 'Liebes Herz', perdita: 'Stabat, perdita' };
 const said = {
   hold: ['The picture stopped. The song went on.', 'התמונה נעצרה. השיר המשיך.'], loop: ['It repeated itself.', 'היא חזרה על עצמה.'],
   void: ['The world did not arrive. Only its names did.', 'העולם לא הגיע. הגיעו רק השמות.'], lag: ['The marks were looking at an older frame.', 'הסימנים הסתכלו על פריים ישן.'],
@@ -63,7 +66,7 @@ const said = {
 const S = [], breaks = []; let T0 = 0;
 for (const s of PRINT) {
   const gap = new Uint8Array(s.env.length); s.br.forEach(([t, d, k, x]) => { for (let i = Math.floor(t * HZ); i <= (t + d) * HZ; i++) gap[i] = 1; breaks.push({ s: s.id, t, d, k, x, T: T0 + t + d / 2 }) });
-  for (let i = 0; i < s.env.length; i++) S.push({ e: parseInt(s.env[i], 36) / 35, gap: gap[i], pink: i / HZ > ({ stabat: 109, liebes: 157.52 }[s.id] ?? 1e9) });
+  for (let i = 0; i < s.env.length; i++) S.push({ e: parseInt(s.env[i], 36) / 35, gap: gap[i], pink: i / HZ > ({ stabat: 109, liebes: 157.52, perdita: 286.65 }[s.id] ?? 1e9) });
   T0 += s.env.length / HZ;
 }
 let W = 0, H = 0, cur = breaks.findIndex(b => b.k === 'unheard'), touched = 0, vis = true;
