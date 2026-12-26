@@ -51,7 +51,7 @@ $$('video[data-loop]').forEach(v => seen.observe(v));
 
 /* ---- the fingerprint: one spiral line, TURN seconds a turn, broken where PRINT says so ---- */
 const cv = $('#print'), g = cv.getContext('2d'), HZ = 12.5, TURN = 9, SUB = 4, TREM = 6.4, PINK = '#ff3888';
-const names = { stabat: 'Stabat Mater', casta: 'Casta Diva', gloria: 'Gloria', liebes: 'Liebes Herz' };
+const names = { stabat: 'Stabat Mater', casta: 'Casta Diva', gloria: 'Gloria', liebes: 'Liebes Herz', solveig: 'Solveig’s Song' };
 const said = {
   hold: ['The picture stopped. The song went on.', 'התמונה נעצרה. השיר המשיך.'], loop: ['It repeated itself.', 'היא חזרה על עצמה.'],
   void: ['The world did not arrive. Only its names did.', 'העולם לא הגיע. הגיעו רק השמות.'], lag: ['The marks were looking at an older frame.', 'הסימנים הסתכלו על פריים ישן.'],
