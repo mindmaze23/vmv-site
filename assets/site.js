@@ -48,6 +48,7 @@ const seen = new IntersectionObserver(es => es.forEach(({ target: v, isIntersect
   if (still) return; if (on) { if (!v.src) v.src = v.dataset.loop; v.play().catch(() => {}) } else v.pause();
 }), { rootMargin: '10%' });
 $$('video[data-loop]').forEach(v => seen.observe(v));
+new IntersectionObserver(([e]) => $('.mark').classList.toggle('off', e.isIntersecting), { rootMargin: '-56px 0px 0px' }).observe($('h1'));   // the title already says VMV
 
 /* ---- the fingerprint: one spiral line, TURN seconds a turn, broken where PRINT says so ---- */
 const cv = $('#print'), g = cv.getContext('2d'), HZ = 12.5, TURN = 9, SUB = 4, TREM = 6.4, PINK = '#ff3888';
