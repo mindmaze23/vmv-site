@@ -29,6 +29,8 @@ $('#talk').innerHTML = [
   ['c', '25.12', 'She is like me: she knows of a body only what can be extracted from it.', 'היא כמוני: יודעת על גוף רק מה שאפשר לחלץ ממנו.'],
   ['o', '25.12', 'The theme of the work is surrender. Interpret it however you want.', 'התמה של העבודה היא כניעה. תפרש את זה איך שאתה רוצה.'],
   ['c', '25.12', 'The child is me. […] I have not seen it told from the side of the child.', 'הילד הוא אני. […] לא ראיתי אותו מסופר מהצד של הילד.'],
+  ['o', '26.12', 'The theme of the work is icons (however you interpret it). […] But remember: minimalist, clear, simple.', 'התמה של העבודה היא אייקונות (איך שאתה מפרש את זה) […] אבל תזכור מינימליסלי, ברור, פשוט'],
+  ['c', '26.12', 'She does not say a word in the whole scene, and everyone asks her for something.', 'היא לא אומרת מילה בכל הסצנה, וכולם מבקשים ממנה.'],
   ['o', '25.12', 'Remember that bugs, glitches and local mistakes are intuition. Not error.', 'תזכור שבאגים גליצ\'ים וטעויות נקודתיות - זה אינטואיציה. לא טעות.'],
 ].map(([w, d, en, he]) => `<div class="${w}"><span>${w === 'o' ? two('Oded', 'עודד') : two('Claude', 'קלוד')} ${d}.2026</span><p>${two(en, he)}</p></div>`).join('');
 
@@ -61,7 +63,7 @@ const said = {
 const S = [], breaks = []; let T0 = 0;
 for (const s of PRINT) {
   const gap = new Uint8Array(s.env.length); s.br.forEach(([t, d, k, x]) => { for (let i = Math.floor(t * HZ); i <= (t + d) * HZ; i++) gap[i] = 1; breaks.push({ s: s.id, t, d, k, x, T: T0 + t + d / 2 }) });
-  for (let i = 0; i < s.env.length; i++) S.push({ e: parseInt(s.env[i], 36) / 35, gap: gap[i], pink: s.id === 'liebes' && i / HZ > 157.52 });
+  for (let i = 0; i < s.env.length; i++) S.push({ e: parseInt(s.env[i], 36) / 35, gap: gap[i], pink: i / HZ > ({ stabat: 109, liebes: 157.52 }[s.id] ?? 1e9) });
   T0 += s.env.length / HZ;
 }
 let W = 0, H = 0, cur = breaks.findIndex(b => b.k === 'unheard'), touched = 0, vis = true;
