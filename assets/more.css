@@ -1,0 +1,6 @@
+.intro{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px 4vw;padding:72px var(--g) 84px}.intro h1{font-size:clamp(38px,4.6vw,76px);font-weight:300;line-height:1.05;text-wrap:balance}html[data-l=he] .intro h1{font-weight:700}
+.intro p{max-width:64ch}.intro p+p{margin-top:1em}
+.group{padding-block:72px 40px;gap:12px}
+.more .txt h2{margin-bottom:18px}.by{color:var(--dim);font-size:16px;margin-bottom:12px}.plaque .spec>div:last-child{border-bottom:1px solid var(--line)}
+@media(max-width:860px){.intro{grid-template-columns:minmax(0,1fr);padding-block:44px 52px}}
+@media(max-width:560px){.more nav a:nth-child(-n+8){display:block}.more .spec div{grid-template-columns:minmax(0,1fr);gap:2px}}
