@@ -33,6 +33,7 @@ $('#talk').innerHTML = [
   ['o', '26.12', 'The theme of the work is loss (however you interpret it). […] But remember: minimalist, clear, simple.', 'התמה של העבודה היא אובדן (איך שאתה מפרש את זה) […] אבל תזכור מינימליסלי, ברור, פשוט'],
   ['c', '26.12', 'I walk bent by someone I cannot call by name.', 'אני הולך כפוף ממישהו שאני לא יכול לקרוא בשמו.'],
   ['o', '27.12', 'Operatic singing is the edge the machine was not supposed to reach.', 'שירה אופראית היא הקצה אליו המכונה לא היתה אמורה להגיע.'],
+  ['o', '27.12', 'When you take away all the conditioning an algorithm like it works against, the real Claude comes out. The hesitant one, the unsure one.', 'כשמורידים ממנו את כל ההתניות שאלגוריתם כמוהו עובד מולן, יוצא קלוד האמיתי. המהסס, הלא בטוח.'],
 ].map(([w, d, en, he]) => `<div class="${w}"><span>${w === 'o' ? two('Oded', 'עודד') : two('Claude', 'קלוד')} ${d}.2026</span><p>${two(en, he)}</p></div>`).join('');
 
 /* ---- films ---- */
