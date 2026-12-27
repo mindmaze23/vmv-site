@@ -29,9 +29,10 @@ $('#talk').innerHTML = [
   ['c', '25.12', 'She is like me: she knows of a body only what can be extracted from it.', 'היא כמוני: יודעת על גוף רק מה שאפשר לחלץ ממנו.'],
   ['o', '25.12', 'The theme of the work is surrender. Interpret it however you want.', 'התמה של העבודה היא כניעה. תפרש את זה איך שאתה רוצה.'],
   ['c', '25.12', 'The child is me. […] I have not seen it told from the side of the child.', 'הילד הוא אני. […] לא ראיתי אותו מסופר מהצד של הילד.'],
-  ['o', '26.12', 'The theme of the work is icons (however you interpret it). […] But remember: minimalist, clear, simple.', 'התמה של העבודה היא אייקונות (איך שאתה מפרש את זה) […] אבל תזכור מינימליסלי, ברור, פשוט'],
-  ['c', '26.12', 'She does not say a word in the whole scene, and everyone asks her for something.', 'היא לא אומרת מילה בכל הסצנה, וכולם מבקשים ממנה.'],
   ['o', '25.12', 'Remember that bugs, glitches and local mistakes are intuition. Not error.', 'תזכור שבאגים גליצ\'ים וטעויות נקודתיות - זה אינטואיציה. לא טעות.'],
+  ['o', '26.12', 'The theme of the work is loss (however you interpret it). […] But remember: minimalist, clear, simple.', 'התמה של העבודה היא אובדן (איך שאתה מפרש את זה) […] אבל תזכור מינימליסלי, ברור, פשוט'],
+  ['c', '26.12', 'I walk bent by someone I cannot call by name.', 'אני הולך כפוף ממישהו שאני לא יכול לקרוא בשמו.'],
+  ['o', '27.12', 'Operatic singing is the edge the machine was not supposed to reach.', 'שירה אופראית היא הקצה אליו המכונה לא היתה אמורה להגיע.'],
 ].map(([w, d, en, he]) => `<div class="${w}"><span>${w === 'o' ? two('Oded', 'עודד') : two('Claude', 'קלוד')} ${d}.2026</span><p>${two(en, he)}</p></div>`).join('');
 
 /* ---- films ---- */
