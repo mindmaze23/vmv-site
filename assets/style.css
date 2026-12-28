@@ -66,3 +66,6 @@ dialog form{position:absolute;top:10px;inset-inline-end:var(--g);z-index:2}dialo
 .one .next{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;margin:0;padding:20px var(--g) 28px;border-top:1px solid var(--line)}.one .next a{display:block;font-size:20px}
 @media(max-width:560px){.one header nav a{display:block}.one .spec div{grid-template-columns:minmax(0,1fr);gap:2px}}
 .haiku{font-size:clamp(21px,1.7vw,26px);line-height:1.5;font-weight:300}.one .haiku{margin:20px 0 24px}
+/* titles, menus and buttons in capitals */
+h1,h2,nav a,#lang,button,.btn,.up,.next,.links a{text-transform:uppercase}
+@media(max-width:560px){.one .mark{font-size:15px}.one header nav a,.one #lang{font-size:12px}}

@@ -6,7 +6,7 @@
 .card .haiku{margin:14px 0 16px}.try{color:var(--dim);font-size:17px;line-height:1.45;margin:0 0 20px;max-width:44ch}
 .card{display:flex;flex-direction:column}.card .pic{display:block;border:1px solid var(--line);margin-bottom:16px}.card video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}.card:hover .pic{border-color:var(--ink)}
 .card h2{font-size:27px;line-height:1.15}.card h2 a{text-decoration:none}.door{text-decoration:none}.door h2{font-size:clamp(27px,2.6vw,40px)}
-.song{color:var(--dim);font-size:16px;margin-top:4px}.say{margin:8px 0 18px;max-width:44ch}
+.song{text-transform:uppercase;color:var(--dim);font-size:16px;margin-top:4px}.say{margin:8px 0 18px;max-width:44ch}
 .card .acts{position:static;margin-top:auto}.btn{display:inline-flex;align-items:center;gap:.35em;min-height:44px;padding:0 18px;border:1px solid var(--ink);text-decoration:none;font-size:20px}.btn:hover{border-color:var(--pink)}
 nav [aria-current]{text-decoration:underline}
 @media(max-width:860px){.intro{grid-template-columns:minmax(0,1fr);padding-block:44px 52px}.doors,.trio{grid-template-columns:minmax(0,1fr)}.grid{gap:44px 24px;padding-bottom:64px}}
@@ -14,3 +14,5 @@ nav [aria-current]{text-decoration:underline}
 /* a phone: two films in a row, picture and name; the sentence waits on the film's own page */
 @media(max-width:560px){.grid:not(.doors,.trio){grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 14px}.grid:not(.doors,.trio) .say{display:none}.grid:not(.doors,.trio) h2{font-size:19px;overflow-wrap:anywhere}.grid:not(.doors,.trio) .song{font-size:14px;line-height:1.3;margin-bottom:12px}.grid:not(.doors,.trio) .acts{flex-direction:column;gap:6px}.grid:not(.doors,.trio) .acts>*{justify-content:center;font-size:17px;padding:0 6px}.grid .pic{margin-bottom:12px}}
 @media(max-width:560px){.grid:not(.doors,.trio) .try{font-size:15px;line-height:1.35;margin-top:8px}}
+.cat h1.px,html[data-l=he] .cat h1.px,.door h2.px{font-weight:400}html[dir=rtl] .cat h1,html[dir=rtl] .door h2{text-align:right}
+@media(max-width:560px){.more header{flex-wrap:wrap;height:auto;row-gap:0}.more header .mark{line-height:48px}.more #lang{margin-inline-start:auto}.more header nav{order:3;width:100%;margin:0;justify-content:space-between;gap:8px}.more header nav a{font-size:13px;line-height:40px}.cat h1.px{font-size:34px}}
