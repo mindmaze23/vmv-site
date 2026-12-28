@@ -61,4 +61,7 @@ dialog form{position:absolute;top:10px;inset-inline-end:var(--g);z-index:2}dialo
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 /* the page of one film, the address that is shared */
 .one main{min-height:calc(100svh - 56px)}.one video{display:block;width:100%;aspect-ratio:16/9;max-height:calc(100svh - 56px);background:#000;object-fit:contain}
-.one .txt{padding-block:36px 72px}.one .acts{position:static;flex-wrap:wrap;gap:10px 22px;margin-top:28px}.one .acts a{display:flex;align-items:center;min-height:44px;font-size:20px}.one #lang{margin-inline-start:auto}
+.one .txt{padding-block:36px 72px}.one .acts{position:static;flex-wrap:wrap;gap:10px 22px;margin-top:28px}.one .acts a{display:flex;align-items:center;min-height:44px;font-size:20px}.one .mark:has(+#lang){margin-inline-end:auto}
+.one h1{font-size:clamp(34px,4vw,64px);margin-bottom:18px}.one .plaque .by{color:var(--dim);font-size:16px;margin-bottom:12px}.one .plaque .spec>div:last-child{border-bottom:1px solid var(--line)}
+.one .next{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;margin:0;padding:20px var(--g) 28px;border-top:1px solid var(--line)}.one .next a{display:block;font-size:20px}
+@media(max-width:560px){.one header nav a{display:block}.one .spec div{grid-template-columns:minmax(0,1fr);gap:2px}}

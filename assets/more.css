@@ -1,6 +1,14 @@
 .intro{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px 4vw;padding:72px var(--g) 84px}.intro h1{font-size:clamp(38px,4.6vw,76px);font-weight:300;line-height:1.05;text-wrap:balance}html[data-l=he] .intro h1{font-weight:700}
 .intro p{max-width:64ch}.intro p+p{margin-top:1em}
-.group{padding-block:72px 40px;gap:12px}
-.more .txt h2{margin-bottom:18px}.by{color:var(--dim);font-size:16px;margin-bottom:12px}.plaque .spec>div:last-child{border-bottom:1px solid var(--line)}
-@media(max-width:860px){.intro{grid-template-columns:minmax(0,1fr);padding-block:44px 52px}}
-@media(max-width:560px){.more nav a:nth-child(-n+8){display:block}.more .mark{font-size:0}.more .logo{height:26px}.more .spec div{grid-template-columns:minmax(0,1fr);gap:2px}}
+.cat{padding:44px var(--g) 48px;display:grid;gap:12px}.cat h1{font-size:clamp(38px,4.6vw,76px);font-weight:300;line-height:1.05}html[data-l=he] .cat h1{font-weight:700}.up{font-size:16px;color:var(--dim)}.up a{display:inline-block;line-height:44px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:56px 28px;padding:0 var(--g) 92px}.doors{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{display:flex;flex-direction:column}.card .pic{display:block;border:1px solid var(--line);margin-bottom:16px}.card video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}.card:hover .pic{border-color:var(--ink)}
+.card h2{font-size:27px;line-height:1.15}.card h2 a{text-decoration:none}.door{text-decoration:none}.door h2{font-size:clamp(27px,2.6vw,40px)}
+.song{color:var(--dim);font-size:16px;margin-top:4px}.say{margin:8px 0 18px;max-width:44ch}
+.card .acts{position:static;margin-top:auto}.btn{display:inline-flex;align-items:center;gap:.35em;min-height:44px;padding:0 18px;border:1px solid var(--ink);text-decoration:none;font-size:20px}.btn:hover{border-color:var(--pink)}
+nav [aria-current]{text-decoration:underline}
+@media(max-width:860px){.intro{grid-template-columns:minmax(0,1fr);padding-block:44px 52px}.doors,.pair{grid-template-columns:minmax(0,1fr)}.grid{gap:44px 24px;padding-bottom:64px}}
+@media(max-width:560px){.more nav a:nth-child(-n+8){display:block}.more .mark{font-size:0}.more .logo{height:26px}}
+/* a phone: two films in a row, picture and name; the sentence waits on the film's own page */
+@media(max-width:560px){.grid:not(.doors,.pair){grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 14px}.grid:not(.doors,.pair) .say{display:none}.grid:not(.doors,.pair) h2{font-size:19px;overflow-wrap:anywhere}.grid:not(.doors,.pair) .song{font-size:14px;line-height:1.3;margin-bottom:12px}.grid:not(.doors,.pair) .acts{flex-direction:column;gap:6px}.grid:not(.doors,.pair) .acts>*{justify-content:center;font-size:17px;padding:0 6px}.grid .pic{margin-bottom:12px}}
