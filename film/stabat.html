@@ -19,7 +19,7 @@
 <header><a class="px mark" href="../index.html" dir="ltr"><img class="logo" src="../assets/logo.svg" alt="VMV" width="58" height="28"> FINGERPRINT</a><button id="lang" type="button"><span data-t="en" lang="he" dir="rtl">עברית</span><span data-t="he" lang="en" dir="ltr">English</span></button></header>
 <main>
 <video id="player" src="../media/stabat.mp4" poster="../media/stabat.jpg" controls playsinline preload="metadata"></video>
-<div class="txt"><div><h1 class="px">Stabat Mater</h1><p class="lead"><span data-t="en" lang="en" dir="ltr">Loss is not the one who is gone. It is the shape of those who carried him.</span><span data-t="he" lang="he" dir="rtl">האובדן הוא לא מי שאיננו. הוא הצורה של מי שנשא אותו.</span></p>
+<div class="txt"><div class="col"><h1 class="px">Stabat Mater</h1><p class="lead"><span data-t="en" lang="en" dir="ltr">Loss is not the one who is gone. It is the shape of those who carried him.</span><span data-t="he" lang="he" dir="rtl">האובדן הוא לא מי שאיננו. הוא הצורה של מי שנשא אותו.</span></p>
 <div class="acts"><button class="share px" type="button" data-share="stabat"><span data-t="en" lang="en" dir="ltr">Share</span><span data-t="he" lang="he" dir="rtl">שיתוף</span></button><a href="../index.html#stabat"><span data-t="en" lang="en" dir="ltr">About this film</span><span data-t="he" lang="he" dir="rtl">על הסרט</span></a></div></div></div>
 
 </main>
@@ -27,6 +27,6 @@
 const r = document.documentElement; let L; const set = l => { L = l; r.dataset.l = r.lang = l; r.dir = l === 'he' ? 'rtl' : 'ltr'; try { localStorage.setItem('vmv-lang', l) } catch {} };
 let v; try { v = localStorage.getItem('vmv-lang') } catch {} set(v || ((navigator.language || '').startsWith('he') ? 'he' : 'en')); document.querySelector('#lang').onclick = () => set(L === 'en' ? 'he' : 'en');
 }</script>
-<script src="../assets/share.js"></script>
+<script src="../assets/share.js"></script><script src="../assets/print.js"></script><script src="../assets/marks.js"></script>
 </body>
 </html>

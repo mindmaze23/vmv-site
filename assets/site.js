@@ -40,7 +40,7 @@ $('#talk').innerHTML = [
 const dlg = $('#film'), player = $('#player');
 const open = (id, t = 0) => {
   const src = `media/${id}.mp4`; if (!player.src.endsWith(src)) player.src = src;
-  const go = () => { player.currentTime = t; player.play().catch(() => {}) };
+  const go = () => { player.currentTime = t && t + 2;                     /* every film opens with a head of 2 seconds (vmv/ends.py) */ player.play().catch(() => {}) };
   player.readyState > 0 ? go() : player.addEventListener('loadedmetadata', go, { once: true }); player.load && player.readyState === 0 && player.load();
   dlg.showModal();
 };
