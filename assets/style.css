@@ -65,3 +65,4 @@ dialog form{position:absolute;top:10px;inset-inline-end:var(--g);z-index:2}dialo
 .one h1{font-size:clamp(34px,4vw,64px);margin-bottom:18px}.one .plaque .by{color:var(--dim);font-size:16px;margin-bottom:12px}.one .plaque .spec>div:last-child{border-bottom:1px solid var(--line)}
 .one .next{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;margin:0;padding:20px var(--g) 28px;border-top:1px solid var(--line)}.one .next a{display:block;font-size:20px}
 @media(max-width:560px){.one header nav a{display:block}.one .spec div{grid-template-columns:minmax(0,1fr);gap:2px}}
+.haiku{font-size:clamp(21px,1.7vw,26px);line-height:1.5;font-weight:300}.one .haiku{margin:20px 0 24px}
